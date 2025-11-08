@@ -1,0 +1,78 @@
+{
+   "POEBuild": {
+      "Name": "Kinetic Rain Elementalist",
+      "Version": "3.27",
+      "Level": "31",
+      "Ascendancy": {
+         "Class": "Elementalist",
+         "Points": {
+            "NormalLab": "Shaper of Storms",
+            "CruelLab": "Mastermind of Discord",
+            "MercilessLab": "Liege of the Primordial",
+            "EternalLab": "Elemancer"
+         }
+      },
+      "PassiveTree": {
+         "Stage": [
+            {
+               "_Level": "31",
+               "__text": "Earlygame Nodes: Life, Elemental Damage, Projectile Damage"
+            },
+            {
+               "_Level": "50",
+               "__text": "Midgame Nodes: Life, Projectile Scaling, Elemental Damage Boost"
+            },
+            {
+               "_Level": "70",
+               "__text": "Pre-Mapping Nodes: Crit Chance, Dual Wand Prep, Defensive Nodes"
+            }
+         ]
+      },
+      "SkillGems": {
+         "Main6Link": {
+            "Gem": [
+               "Kinetic Rain"
+            ],
+            "Support": [
+               "Volley Support",
+               "Elemental Damage with Attacks",
+               "Added Cold Damage",
+               "Inspiration",
+               "Increased Area of Effect"
+            ]
+         },
+         "Movement": {
+            "Gem": [
+               "Frost Dash"
+            ]
+         },
+         "Utility": {
+            "Gem": [
+               "Snipers Mark",
+               "Warlords Mark",
+               "Skitterbots",
+               "Arctic Armour",
+               "Flesh and Stone"
+            ],
+            "Support": [
+               "Mark on Hit"
+            ]
+         }
+      },
+      "Flasks": {
+         "Life": "Bubbling / Seething",
+         "Quicksilver": "Movement Speed",
+         "Granite": "Armor",
+         "Silver": "Onslaught",
+         "Mana": "Optional"
+      },
+      "GearNotes": {
+         "Wand": "+1 Level to Socketed Gems / %Phys to Cold",
+         "Shield": "%Block / %Life / Resist",
+         "Rings": "Life + Resist / Crit Multi optional later",
+         "Amulet": "Life + Resist / Crit Multi optional later",
+         "Boots": "Life / Resist / Move Speed",
+         "TabulaRasa": "Temporary 6-Link"
+      }
+   }
+}
